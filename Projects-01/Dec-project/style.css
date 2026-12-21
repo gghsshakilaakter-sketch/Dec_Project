@@ -1,0 +1,71 @@
+/* Show dropdown on mouse hover */
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Optional: Dropdown animation */
+.dropdown-menu {
+    margin-top: 0;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Mega Menu */
+.mega-dropdown {
+    position: static;
+}
+
+.mega-menu {
+    width: 100%;
+    left: 0;
+    right: 0;
+    top: 100%;
+    border-radius: 0;
+    border: none;
+    padding: 25px !important;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Show on mouse hover */
+.mega-dropdown:hover .mega-menu {
+    display: block;
+}
+
+/* Mega Menu Items */
+.mega-item {
+    padding: 10px;
+}
+
+.mega-item h6 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.mega-item img {
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.mega-item p {
+    font-size: 13px;
+    text-align: justify;
+    margin-top: 10px;
+}
+
+.mega-item .btn {
+    border-radius: 0;
+    padding: 5px 20px;
+}
